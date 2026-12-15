@@ -1,0 +1,25 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: clang++.exe build active file",
+            "command": "C:\\MinGW\\bin\\clang++.exe",
+            "args": [
+                "-std=c++17",
+                "-Os",
+                "-fcolor-diagnostics",
+                "-fansi-escape-codes",
+                "-Dexprtk_disable_enhanced_features",
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": { "kind": "build", "isDefault": true }
+        }
+    ]
+}
